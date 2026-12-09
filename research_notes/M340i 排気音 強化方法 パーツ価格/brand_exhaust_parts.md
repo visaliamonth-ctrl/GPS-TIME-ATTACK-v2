@@ -217,3 +217,53 @@ GPFを残したまま**フロント側の消音要素を変える**正規品と�
 ### Gaps
 - REMUS 085020 1000（フロント）の「front silencer replacement」の内容（消音量、ストレート化の度合い）と、日本の正規代理店（阿部商会）での取扱いは未確認。
 - 各ミッドパイプやリンクパイプが実際にGPF本体を取り去るのか、GPFより後ろの管だけを替えるのかについて、Akrapovič AKRE-BM/SS/7とEisenmann B5465はメーカーの明確な一次記述が得られなかった。リマップ必須という記載から推測している。
+
+---
+
+## 5. 【追加要望】日本仕様のGPF付きM340iに付く「最も大きな音」が出るハードウェア（音量順）— バルブコントローラーでは物足りない場合
+
+### Takeaway
+GPFを残したまま付けられる部品のうち、**公表値またはメーカー説明で最も大きい部類**は、①**REMUS Racing アクスルバック 085120 1500（GPF車専用、2バルブ内蔵、ECEなし）＋ REMUS フロントサイレンサー 085020 1000**、②**Supersprint 527004 バルブ付きリア（OPF車適合、型式認証なし）**、③**Cobra Sport GPF-back シングルバルブ「レース」リアサイレンサー（アイドル +7.6dB、4,000rpm +6.2dB）／非レゾ版**。合法のまま最大を狙う場合（E/eマーク付き）は、**Cobra以外ではMilltek OPF-back（Eマーク/ECE R59）、REMUS Sport 085020 1500＋フロント 085020 1000（ECE）、GRAIL（ECE）、Akrapovič Slip-On（ECE）**。ただしAkrapovičは評者が「車外音量はもう少し欲しかった」と書いており、公道用の中では控えめな部類。数値（dB）を公表しているのはCobra Sportだけで、他社は定性的な説明しかない。Akrapovič Evolution、Valvetronic Designs、Fi、Eisenmann非レゾセンター、Scorpion GPFデリートなど「さらに大きい」と思われる選択肢は、GPF除去を伴うか非GPF車専用。
+
+### Cited Findings
+- **Cobra Sport の公表dB（GPF-back、メーカー測定、純正比）**: シングルバルブ（大型の「レース」スタイル・リアサイレンサー、全モードで大きめ）はアイドル **65.9dB（+7.6dB）**、静止4,000rpm **88.1dB（+6.2dB）**、測定はスポーツモード。ツインバルブはアイドル 61.7dB（+3.4dB）、4,000rpm 87.8dB（+5.9dB）で、コンフォートでは静か、スポーツでレーシングトーン — [auto-parts.jp BM153TP38](https://www.auto-parts.jp/c/BMW-Parts/BMW3/BMW3_G20/G20_Exhaust/G20_muffler/BM153TP38); [MStyle](https://mstyle.co.uk/bmw-g20-g21-m340i-single-valved-quad-exit-gpf-ppf-back-performance-exhaust.html)（スニペット）
+- Cobra Sport には「GPF Back System (Non Resonated)」（€1,777）があり、より大きい「レース」スタイルのリアサイレンサーと組み合わされるという — [DDesign](https://www.ddesignmotorsport.com/en/-bmw-m340i-g20-2019-valved-gpf-ppf-back-to-oem-tailpipes-exhaust-system-cobra-sport); 検索要約
+- 純正の静止4,000rpm（Cobraの値から逆算すると約81.9dB）に対し、+6.2dBは音のエネルギーで約4倍、聴感でおよそ1.5倍に相当する（一般的な音響の換算による推論）。G20 M340iのGPF-back製品で、他社のdB公表値や独立した比較測定は見つからなかった — [検索結果](https://www.driftshop.com/cobra-sport-valved-gpf-back-exhaust-system-for-bmw-m340i-g20g21-2019-quad-exit-1.html)（スニペット）
+- **REMUS Sport と Racing の違い**（x-ph）: Sport 085020 1500 は「より深く洗練された音、室内のこもり音（ドローン）を抑える」、ECE。Racing 085120 1500 は「a louder, more aggressive exhaust tone」、フリーフローで背圧が低い — [x-ph.com](https://x-ph.com/blog/remus-axleback-exhaust-systems-for-bmw-m240i-m340i-m440i-g42-g20-g22-sport-racing-rear-silencers)
+- REMUS Racing 085120 1500 は「M340i M440i With GPF」「2 integrated valves」「NO ECE TYPE APPROVAL」「aggressive racing sound」で、サーキット・オフロード用。純正のバルブ系に統合され、純正の車載電子制御で作動する — [REMUS Australia](https://remusaustralia.com.au/exhaust-racing-axle-back-system-m340i-m440i-with-2-integrated-valves-no-ece-type-approval-085120-1500); 検索要約
+- REMUS フロントサイレンサー 085020 1000（G3L w/GPF、$766.08、EC表記）は、前側の消音器を替える数少ないGPF車用の正規品 — [Autobarn](https://www.autobarn.net/products/remus-remus-2019-bmw-m340i-g20-sedan-xdrive-g3l-w-gpf-front-silencer-t14-474986)（スニペット）
+- **Supersprint 527004**: OPF付きのM340iセダン/ツーリングに適合するバルブ付きリア（純正テール用）、「Without European or Swiss Homologation」、€3,530.07 — [m4tuning](https://m4tuning.com/en/supersprint/219171-supersprint-527004.html)
+- **Eisenmann**: G20 M340i用「Race」リアマフラーの価格とdBは見つからなかった。Eisenmannは他車種（F97 X3M）で「米国向けの Race サウンドは標準の Sport サウンドより20%大きい」と説明している — [BimmerWorld（F97 X3M）](https://www.bimmerworld.com/Exhaust/Cat-Backs/Eisenmann-Race-Muffler-Quad-Tips-F97-X3M-B334421024.html)（スニペット）。G20用の非レゾ センターパイプ B5465（$1,295）はリマップ必須 — [Bulletproof](https://bulletproofautomotive.com/?p=446900)
+- **Milltek**: G20 M340i用で「非レゾネーター（より大きい音）」のOPF-backは見つからなかった。Milltekが非レゾの“louder”GPF-backを出しているのはF20/21 M140iやG8x M3/M4など。G20用OPF-backは「deeper, sportier note, zero cabin drone」（ベンダー説明）で、Tegiwaは「ECE R59 approved」と表記 — [Tegiwa](https://www.tegiwa.com/products/milltek-bmw-3-series-g20-g21-m340i-xdrive-saloon-touring-models-opf-gpf-models-only-2019-2023-particulate-filter-back-exhaust)（スニペット）; [millteksport.com](https://www.millteksport.com/BMW_G2021_M340i_G22_M440i_OPF_Back_Exhaust_System_with_Quad_Black_GT100_Black_Trims--product--5490.html)
+- **Akrapovič Slip-On（OPF）**: BMWBLOGの評者によれば、狙いは純正OPFがこもらせた音色の改善で、室内音は明確に良くなったが、**車外の音量はもう少し欲しかった**という。別記事（AutoTopNL動画）では「大きすぎず、純正よりずっと良く、うるさくない」 — [BMWBLOG（p=316961）](https://www.bmwblog.com/?p=316961); [BMWBLOG 2022-07-07](https://www.bmwblog.com/2022/07/07/bmw-m340i-akrapovic-exhaust/)
+- Akrapovič **Evolution Line** は非OPF車用で、ECE証明書はOPF車にしか有効でない。OPF車でEvolution相当の音を得るには、Slip-Onに「OPF車用 Evolution リンクパイプ」（リマップ必須、サーキット専用）を足すことになる — [akrapovic.com](https://www.akrapovic.com/en/car/product/21600/BMW/M340I-G20-G21-OPF-GPF/2025?brandId=19&modelId=1174&yearId=7923); [Titan Motorsports](https://titanmotorsports.com/products/akrapovic-2020-bmw-m340i-g20-2021-bmw-m440i-g22-w-opf-gpf-evolution-link-pipe-set-ss)
+- **Valvetronic Designs**（参考、非GPF設計）: BMP Tuningは「バルブ開と閉で25dB以上の差」と主張。オーナーは「閉じると純正より静か、開くと強烈」「LOUD（必要なときだけ）」と書いている — [BMP Tuning](https://www.bmptuning.com/products/valvetronic-designs-bmw-g20-m340i-m440i-valved-sport-exhaust-system); [Bimmerpost](https://g20.bimmerpost.com/forums/showthread.php?p=29960990)（スニペット）
+- **iPE**（国内 RC-BIMMER 販売、¥682,000〜）: 販売店が「ユーザー自身の設定によって大音量を発する場合がございますので、住宅街などでのご使用はお控えください」と注意している。フロントパイプとセンターパイプを含むフルシステムだが、国内販売ページにGPF対応の記載はない — [RC-BIMMER](https://shop-bimmer2005.ocnk.net/product/3747)。海外ではOPF版（ミッド＋フロントパイプ付き、$3,500）がある — [Top End](https://www.topendmotorsports.com/bmw/3-series-g/engine/exhaust/ipe/valvetronic-exhaust-system-with-mid-pipe-and-front-pipe-stainless-20726.php)（スニペット）
+- **AWE**: Touring（180 Technologyでドローン抑制）とTrack（ストレート区間、より大きい）があり、純正ダウンパイプ車には非レゾ版を推奨。AWEはBimmerpostで「dBの測定値は手元にない」と回答している — [Bimmerpost AWE thread](https://g20.bimmerpost.com/forums/showthread.php?t=1737309)（スニペット）; [auto-parts.jp](https://www.auto-parts.jp/c/BMW-Parts/BMW3/BMW3_G20/G20_Exhaust/G20_muffler/awe3015-11058)
+- 3D Design 4101-32014 は「車検対応で音量は控えめ」と自ら説明している — [3ddesign.jp](https://www.3ddesign.jp/product_bmw_exhaust.htm)
+
+### 音量順の整理（GPFを残せる部品のみ。推定を含む）
+
+| 順位（大→小、推定） | 構成 | 価格（円換算） | 根拠 | 日本での合法性 |
+|---|---|---|---|---|
+| 1 | REMUS Racing 085120 1500（2バルブ、GPF車用）＋REMUS フロントサイレンサー 085020 1000 | Racingは A$9,473（バンドル、≈¥100万）＋ $766（≈¥12.3万） | 「louder, more aggressive」、No ECE、前後の消音器を両方交換 | **ECEなし → 車検不可の可能性が高い**（フロントはEC表記あり） |
+| 2 | Supersprint 527004 バルブ付きリア（＋フロントパイプ 527012） | €3,530（≈¥61.6万）＋€883（≈¥15.4万） | 型式認証なしのスポーツ品（dB未公表） | **認証なし → 車検不可の可能性が高い** |
+| 3 | Cobra Sport GPF-back シングルバルブ／非レゾ（大型レース・リアサイレンサー） | ¥343,800〜478,980（国内）、€1,777（非レゾ）、£1,042〜 | **+7.6dB（アイドル）／+6.2dB（4,000rpm）**。公表値は最大 | 認証の記載なし → 車検は不確実 |
+| 4 | Cobra Sport GPF-back ツインバルブ | ¥508,980〜569,980 | +3.4dB／+5.9dB。コンフォートでは静か | 同上 |
+| 5 | REMUS Sport 085020 1500＋フロント 085020 1000（両方ECE） | $2,477〜3,674＋$766（≈¥52〜71万） | Sportは「深く洗練、ドローン抑制」だが、前後を両方替える | **ECE（eマーク）→ 阿部商会の基準では車検対応枠** |
+| 6 | Milltek OPF-back SSXBM1159（バルブ付き） | £2,019〜2,213（≈¥42〜46万） | 「deeper, sportier」、ドローンゼロをうたう | **Eマーク BMWM340／ECE R59** |
+| 7 | GRAIL ECE 可変バルブ | ¥592,000 | 「LOUD BUT LEGAL」（dB未公表） | **ECE** |
+| 8 | Akrapovič Slip-On S-BM/T/30H（OPF） | ≈¥95〜123万 | 評者は「大きすぎない、車外はもっと欲しい」 | **ECE（OPF車のみ）** |
+| 9 | 3D Design 4101-32014（バルブ付き） | ¥390,500 | 「車検対応で音量は控えめ」 | **車検○（国内）** |
+
+参考（GPF除去・非GPF設計のため日本では不可）: Valvetronic Designs（開閉差25dB以上と主張）、Fi Exhaust、Akrapovič Evolution＋OPFリンクパイプ、Eisenmann 非レゾ センター、Scorpion GPFデリート、Milltek SSXBM1160。Turner マフラーデリート（リアのストレート化、米国品、$476）は最も大きい部類と考えられるが、GPF車への適合と合法性は未確認で、日本の騒音規制には適合しないとみられる（推測）。
+
+### Inferences
+- 「バルブコントローラーでは足りない」場合、合法の範囲で最も効くのは、**前後の消音器を両方ECE品に替える構成（REMUS Sport＋フロント）**か、**公表+6〜7.6dBのCobra Sport シングルバルブ（レース・サイレンサー）**だと考えられる。後者は認証表記がないため、車検は不確実。
+- ECEなしのREMUS RacingやSupersprint 527004はさらに大きいと思われるが、日本の近接排気騒音（相対値）や加速騒音の検査で不適合になるリスクが高い（推測）。
+- ドローンの傾向: 非レゾや「レース」系（Cobraシングル、REMUS Racing）はこもり音が出やすく、ツインバルブ・ヘルムホルツ・180 Technology（BimmerWorld、AWE Touring）・REMUS Sportは抑制型（ベンダーの説明に基づく推論）。
+
+### Gaps
+- Cobra以外（REMUS Sport/Racing、Supersprint、GRAIL、Milltek、Akrapovič、AC Schnitzer、3D Design）のdB値は見つからなかった。メーカーへの問い合わせか、オーナーの騒音計実測が必要。
+- G20 M340i用の Eisenmann「Race」リアマフラー、Milltek 非レゾOPF-back、Cobra Sport「Race」（非バルブ）について、品番と価格の一次情報は得られなかった。
+- 純正（日本仕様）の近接排気騒音の値と、相対値規制での許容上限は、この調査範囲では取得していない。
